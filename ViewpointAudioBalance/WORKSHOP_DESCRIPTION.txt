@@ -1,3 +1,5 @@
+[b]Version 0.1.1: Build 42.22 compatibility update. In-game testing completed successfully by the mod maintainer. All existing audio controls and saved preferences are preserved.[/b]
+
 [h1]Hear your surroundings in Viewpoint[/h1]
 
 Footsteps, doors and combat too quiet in first person? Viewpoint - Audio Balance adds independent volume controls for world effects and background ambience in Project Viewpoint's first- and third-person modes.
@@ -21,12 +23,12 @@ Start with a lower output volume and increase gradually. High gain can distort s
 
 [h2]Requirements[/h2]
 [list]
-[*]Project Zomboid [b]Build 42.21[/b].
+[*]Project Zomboid [b]Builds 42.21–42.22[/b]. Compatibility review target: stable 42.22.2; not the 42.23 prerelease.
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528]Project Viewpoint[/url].
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853]ZombieBuddy[/url], with its Java agent installed.
 [/list]
 
-First version tested against the supplied Viewpoint 0.1.6.1 API and with ZombieBuddy 2.3.4. This package allows ZombieBuddy 2.3.0–2.3.4; newer agent versions need an updated compatibility build.
+The original release was tested against Viewpoint 0.1.6.1 and ZombieBuddy 2.3.4. The 0.1.1 compatibility review targeted Viewpoint alpha 0.1.7 and the same released agent 2.3.4. The maintainer subsequently reported all in-game testing successful. It retains the allowed agent range 2.3.0–2.3.4. ZombieBuddy installer 4.4 is a separate version number.
 
 [h2]What the ambience control covers[/h2]
 It controls sounds assigned to the game's Ambient group, including the combined day/night/weather soundscape and environmental hums. Layers inside one FMOD event share the same control; night insects and weather are not individually separated.

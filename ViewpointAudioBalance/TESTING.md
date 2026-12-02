@@ -1,5 +1,30 @@
 # Listening and integration test
 
+## Release validation — v0.1.1 (2026-12-02)
+
+**Result: PASS — owner-reported completion of all in-game testing.** The owner reported: “just got done with all the testing and it's working great.”
+
+The test package was **0.1.1**, targeting stable game **42.22.2**, **Project Viewpoint alpha 0.1.7** and **ZombieBuddy agent 2.3.4**. Those are the supplied test targets; the completion report did not include a fresh console log or exact installed version inventory. The results below record the owner's overall confirmation, not independently inspected logs or separate per-check observations. The installer version is separate from the agent version. The unchanged Java JAR still identifies itself as 0.1.0 in diagnostics. Earlier 42.21 results below remain historical.
+
+Use only one installation of ViewpointAudioBalance during the test. An older local copy may shadow the Workshop copy. Preserve your existing saved gain choices; verify they appear without reconfiguration. Fully restart after replacing the mod so the Java hook can load.
+
+| Current-version check | Result |
+| --- | --- |
+| Mod discovered; Java hook and Lua bridge installed without error | PASS (owner report) |
+| Existing preferences retained; settings page present | PASS (owner report) |
+| Effects and ambience respond independently across all gain choices | PASS (owner report) |
+| 1x, mute and live enable/disable work | PASS (owner report) |
+| First person and third person respond | PASS (owner report) |
+| Isometric restores baseline, including already-playing loops | PASS (owner report) |
+| UI/music and native mute behave as before | PASS (owner report) |
+| Direction, distance behavior and building muffling remain correct | PASS (owner report) |
+| Save reload and full restart preserve settings | PASS (owner report) |
+| No relevant errors or performance regression with the tested mod set | PASS (owner report) |
+
+The successful owner report clears the planned in-game testing step for this metadata-only update. The owner will update **Workshop item 3823974655** separately. This pass covers the tested configuration, not every multiplayer or mod combination. For future regressions, retain console.txt, exact versions/gain values and reproduction details before changing runtime code.
+
+## Repeatable procedures
+
 Use a disposable save. Lower Windows/headphone output before testing the new gain. Keep music at your preferred setting; this companion should not affect it. Record both gain choices and the camera mode with each observation.
 
 1. Fully restart with this companion enabled. Check for `[VAB]` loading, page registration and selected-gain messages. Confirm a ZombieBuddy patch message for `GameSoundClip.getEffectiveVolume` and no patch/exposure error.
