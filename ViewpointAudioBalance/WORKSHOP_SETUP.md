@@ -1,34 +1,33 @@
-# Workshop listing and upload notes
+# Updating the existing Workshop listing
 
 **Title:** Viewpoint - Audio Balance
 
-**Version:** 0.1.0 (first Workshop candidate)
+**Workshop ID:** 3823974655
 
-**Short summary:** Independent world-effects and ambience volume controls for Project Viewpoint's first- and third-person modes.
+**Runtime mod ID:** ViewpointAudioBalance
 
-Paste the complete BBCode from WORKSHOP_DESCRIPTION.txt into the description. Suggested tags, where offered: **Build 42**, **Audio**, **Interface**. The mod ID remains `ViewpointAudioBalance`; the cosmetic rename does not create a new mod or discard saved preferences.
+**Candidate package version:** 0.1.1 — metadata-only Build 42.22 compatibility candidate.
 
-## Upload preparation
+The original Java JAR and Lua code are unchanged. The game range now permits 42.21–42.22. New-version validation targets stable 42.22.2, Viewpoint alpha 0.1.7 and released ZombieBuddy agent 2.3.4. See COMPATIBILITY_REVIEW.md and TESTING.md.
 
-1. Use Project Zomboid's Workshop upload interface to create an item/project folder. Nothing has been uploaded or published by this preparation.
-2. In that project's `Contents/mods/` folder, place the included `ViewpointAudioBalance` folder. Confirm the final relative path is `Contents/mods/ViewpointAudioBalance/42/mod.info`.
-3. Keep the client JAR, Lua file, common directory, source, license and documentation together. Do not include the test game, console logs or dependency JARs.
-4. Add an original preview image or appropriate in-game screenshot through the uploader. This archive has no preview image; the supplied Steam search screenshot is not used as public artwork.
-5. Set the title/description, review the item privately, and publish when satisfied. Add Project Viewpoint and ZombieBuddy as required items on the Workshop item page. Required-item links are a separate listing setting from mod.info dependencies.
+## Local testing first
 
-Required item references:
+1. Fully exit Project Zomboid.
+2. Use one copy of ViewpointAudioBalance for testing; an older local or Workshop copy can shadow the candidate. Preserve your saved local Mod Options preferences.
+3. Stage this candidate in your existing development/upload workflow and run the current-version regression checklist. Capture exact versions and console.txt. The Java startup label still reads 0.1.0 because the tested binary is retained.
+4. Record 42.22 results separately from the historical 42.21 validation. Address a failed check before claiming compatibility or publishing.
 
-- Project Viewpoint: https://steamcommunity.com/sharedfiles/filedetails/?id=3809306528
-- ZombieBuddy: https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853
+## Update after the tests pass
 
-The Java agent installation remains a ZombieBuddy setup requirement; subscribing alone is not a substitute for that project's installation procedure.
+1. Open the **existing** Workshop uploader project whose published item ID is **3823974655**. Keep its current workshop metadata and artwork. Do not create a new listing or clear its published ID.
+2. Update its Contents/mods/ViewpointAudioBalance folder with the candidate files. Confirm Contents/mods/ViewpointAudioBalance/42/mod.info declares modversion=0.1.1 and versionMax=42.22.
+3. Preserve the existing item title, required items and listing identity. Required items remain Project Viewpoint (3809306528) and ZombieBuddy (3619862853). No separate Mod Options dependency is needed.
+4. Once integration results are recorded, replace the candidate-testing notice in WORKSHOP_DESCRIPTION.txt with the actual tested versions/results and use that description on the existing listing. Avoid claiming support for 42.23 or arbitrary future agent versions.
+5. Suggested change note after a pass: "Build 42.22 compatibility update. Updated game-version metadata; retained the existing audio implementation, independent gain controls and saved preferences."
+6. The project owner performs the existing-item upload after testing. Nothing has been published by this candidate preparation.
+
+Do not bundle the game or dependency JARs, console logs or the local research/test environment. Include this mod's compiled client JAR, Lua file, source, license and documentation. Keep the B42 common directory in the packaged folder, even though an empty directory is not stored by Git.
 
 ## Credits
 
-Suggested line: **Development assistance: ChatGPT (OpenAI).** This credits the assistance without implying endorsement by OpenAI or the Viewpoint/ZombieBuddy authors. You remain the publisher and maintainer of your item.
-
-## Validation scope
-
-The owner's initial in-game test was successful in first and third person, with working gain choices and no noticed conflicts in that setup. The console confirms Java loading, Lua exposure, patch application and settings changes. See VALIDATION.md for the evidence and remaining checks. No broad multi-mod compatibility guarantee is made.
-
-Complete the remaining mode/loop restoration, music/UI exclusion, reload/persistence and panning/muffling checks in TESTING.md before calling it a finished stable release. The candidate keeps the tested audio binary, gain defaults, mod ID and preference keys intact.
+Development assistance: **ChatGPT (OpenAI)**. Thanks to the separate Project Viewpoint and ZombieBuddy projects. You remain the publisher and maintainer of this independent addon.

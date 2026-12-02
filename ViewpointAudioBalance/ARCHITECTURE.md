@@ -1,5 +1,7 @@
 # Architecture and findings
 
+For the 0.1.1 Build 42.22 metadata-only candidate, see [Compatibility review](COMPATIBILITY_REVIEW.md). Runtime code, Lua controls and the released JAR remain unchanged; new-version in-game testing is pending. The inspection details below originate from the supplied 42.21 files.
+
 ## Evidence
 
 The supplied console log shows Spatial Zombie Audio loading all ten expected event mappings with explicit 2/35 distance values on three starts. Its diagnostic did not report a failure in those entries. The user's observed distance improvement is useful listening evidence, but the log does not establish the attenuation curve, calibrated loudness or a root cause for the quiet world mix.

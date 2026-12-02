@@ -21,3 +21,13 @@ Remaining explicit checks: isometric restoration with active loops, music/UI exc
 ## Candidate packaging
 
 The Workshop candidate keeps the exact tested Java binary (SHA-256 `d59451a80aa2ab6d8c096491bb17aa8ddfe6e7a42b6c99d7b67b3ee67e36a3ae`). Its internal experimental diagnostic label remains unchanged. The visible mod/page name and documentation are polished; no gain algorithm, defaults, category routing, mod ID or preference key changes were made. Lua options checks were repeated after the display-name edit. Nothing was published to Steam.
+
+## Build 42.22 review — 2026-12-01
+
+The repository's later release validation in TESTING.md records all 12 manual checks passing for the published 0.1.0 version on 42.21, including the broader mode/isolation/persistence checks. That release record supersedes the earlier candidate's pending-results notes above for 42.21 only.
+
+Package 0.1.1 is a metadata/documentation-only compatibility candidate for stable game 42.22.2 and Viewpoint alpha 0.1.7, with released ZombieBuddy agent 2.3.4. Review and baseline checks occurred before editing. No required runtime code change was established. The game maximum is now 42.22 and the minimum remains 42.21; 42.23 prerelease is not enabled.
+
+The production Java sources, Lua options file and JAR are unchanged from main at af587ccde74546cc24d563dc1c329c87fe602fb1. The existing JVM/Lua logic suites pass under the local harnesses. Actual installed 42.22.2 game/Viewpoint binary checks and in-game regression results are pending. See COMPATIBILITY_REVIEW.md for source evidence, test-environment limitations and the unchanged runtime hash.
+
+Workshop item 3823974655 is preserved. No merge, release or Workshop update is performed by this preparation.

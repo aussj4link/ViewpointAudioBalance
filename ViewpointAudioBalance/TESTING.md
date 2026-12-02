@@ -1,5 +1,28 @@
 # Listening and integration test
 
+## Build 42.22 candidate — results pending
+
+Test package **0.1.1** with stable game **42.22.2**, current **Project Viewpoint alpha 0.1.7** and released **ZombieBuddy agent 2.3.4**. Record your exact installed versions from their metadata/log; the installer version is separate. The Java JAR is unchanged and still identifies itself as 0.1.0 in diagnostics. All earlier 42.21 pass results below remain historical.
+
+Use only one installation of ViewpointAudioBalance during the test. An older local copy may shadow the Workshop copy. Preserve your existing saved gain choices; verify they appear without reconfiguration. Fully restart after replacing the mod so the Java hook can load.
+
+| Current-version check | Result |
+| --- | --- |
+| Mod discovered; Java hook and Lua bridge installed without error | Pending |
+| Existing preferences retained; settings page present | Pending |
+| Effects and ambience respond independently across all gain choices | Pending |
+| 1x, mute and live enable/disable work | Pending |
+| First person and third person respond | Pending |
+| Isometric restores baseline, including already-playing loops | Pending |
+| UI/music and native mute behave as before | Pending |
+| Direction, distance behavior and building muffling remain correct | Pending |
+| Save reload and full restart preserve settings | Pending |
+| No relevant errors or performance regression with the tested mod set | Pending |
+
+Attach console.txt plus exact versions/gain values and results before merging or updating **Workshop item 3823974655**. A local test pass is not a blanket multiplayer or multi-mod compatibility claim. If a check fails, retain the error and reproduction before changing runtime code.
+
+## Repeatable procedures
+
 Use a disposable save. Lower Windows/headphone output before testing the new gain. Keep music at your preferred setting; this companion should not affect it. Record both gain choices and the camera mode with each observation.
 
 1. Fully restart with this companion enabled. Check for `[VAB]` loading, page registration and selected-gain messages. Confirm a ZombieBuddy patch message for `GameSoundClip.getEffectiveVolume` and no patch/exposure error.

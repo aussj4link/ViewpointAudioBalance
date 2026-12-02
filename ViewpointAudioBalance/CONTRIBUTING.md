@@ -1,6 +1,6 @@
 # Contributing and building
 
-Use a legitimate Build 42.21 installation, the separately installed Viewpoint/ZombieBuddy versions listed in mod.info and a disposable save. Keep Java 25 available for builds against the real game API (the supplied engine classes have major version 69).
+Use a legitimate supported game installation (42.21 for the original validation or stable 42.22.2 for the new candidate), the separately installed Viewpoint/ZombieBuddy versions listed in mod.info and a disposable save. Keep Java 25 available for builds against the real game API (the supplied engine classes have major version 69).
 
 Build with real dependencies:
 

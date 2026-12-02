@@ -4,7 +4,9 @@ Independent volume controls for world effects and background ambience in Project
 
 If footsteps, doors, combat or the ambient soundscape feel too quiet in Viewpoint, this mod lets you raise them to a comfortable level without turning up music or menu clicks. It adjusts playback gain while retaining the game's sound events, spatial positioning and distance settings.
 
-**Version 0.1.0 — initial Steam Workshop release.** All 12 manual Workshop regression checks were reported as passing in Project Zomboid Build 42.21. This validates the tested configuration, not compatibility with every mod or future build.
+**Version 0.1.1 — Build 42.22 compatibility test candidate.** The game-version gate now permits 42.21–42.22. The Java JAR, Lua options code and saved preference keys are unchanged. Testing on stable 42.22.2 with Viewpoint alpha 0.1.7 and ZombieBuddy 2.3.4 is pending; see [Compatibility review](COMPATIBILITY_REVIEW.md).
+
+The published 0.1.0 release passed all 12 reported manual Workshop regression checks on Build 42.21. That historical result does not establish a pass on 42.22.2. This candidate is for local testing before updating the existing listing.
 
 [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3823974655) | [Testing and validation](TESTING.md) | [Detailed validation notes](VALIDATION.md)
 
@@ -45,9 +47,9 @@ Installing, updating or removing the Java mod requires a **full game restart**. 
 
 ## Requirements and compatibility
 
-- Project Zomboid **Build 42.21**.
-- **Project Viewpoint**, tested against the supplied **0.1.6.1 API**.
-- **ZombieBuddy**, tested in-game with **2.3.4**. The package allows 2.3.0–2.3.4; newer agent APIs need verification/rebuilding before expanding the version limit.
+- Project Zomboid **42.21–42.22**. Stable **42.22.2** is the new test target; **42.23 prerelease is not enabled** by this candidate.
+- **Project Viewpoint**: original validation used the supplied **0.1.6.1 API**. **Alpha 0.1.7** is the new integration target; its published internals retain the mode flag used here.
+- **ZombieBuddy**, originally tested in-game with **2.3.4**, which remains the released agent version reviewed for this candidate. The existing allowed range stays **2.3.0–2.3.4**. Installer **4.4** is not agent version 4.4.
 
 There is one small hook at an existing clip-volume calculation, with no extra update loop, replacement audio bank or save-data changes. Mods patching that same calculation or redefining categories may interact. Unsupported custom categories and sounds bypassing GameSoundClip may not respond.
 
@@ -55,7 +57,7 @@ There is one small hook at an existing clip-volume calculation, with no extra up
 
 ## Troubleshooting
 
-Look for `[VAB]` entries in `%USERPROFILE%\Zomboid\console.txt`: Java loading, native options registration and selected-gain messages. The tested JAR retains its original `Experimental 0.1.0` diagnostic label; the Workshop release uses that tested binary.
+Look for `[VAB]` entries in `%USERPROFILE%\Zomboid\console.txt`: Java loading, native options registration and selected-gain messages. Package 0.1.1 deliberately retains the released JAR and its original `Experimental 0.1.0` diagnostic label. That message does not mean the metadata update failed.
 
 If controls appear but do nothing, check Java-mod loading and the installed agent version, then fully restart. If only particular sounds fail to respond, report their names/context and camera mode.
 
