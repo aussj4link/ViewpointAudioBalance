@@ -1,32 +1,25 @@
 # Updating the existing Workshop listing
 
 **Title:** Viewpoint - Audio Balance
-
 **Workshop ID:** 3823974655
-
 **Runtime mod ID:** ViewpointAudioBalance
+**Package version:** 0.1.1 — metadata-only Build 42.22 compatibility update.
 
-**Candidate package version:** 0.1.1 — metadata-only Build 42.22 compatibility candidate.
+The owner reported completing all in-game testing successfully on 2026-12-02. Review targets were stable 42.22.2, Viewpoint alpha 0.1.7 and ZombieBuddy agent 2.3.4; see TESTING.md for the scope of the report. The original Java JAR and Lua code are unchanged. The game range permits 42.21–42.22.
 
-The original Java JAR and Lua code are unchanged. The game range now permits 42.21–42.22. New-version validation targets stable 42.22.2, Viewpoint alpha 0.1.7 and released ZombieBuddy agent 2.3.4. See COMPATIBILITY_REVIEW.md and TESTING.md.
-
-## Local testing first
+## Owner upload steps
 
 1. Fully exit Project Zomboid.
-2. Use one copy of ViewpointAudioBalance for testing; an older local or Workshop copy can shadow the candidate. Preserve your saved local Mod Options preferences.
-3. Stage this candidate in your existing development/upload workflow and run the current-version regression checklist. Capture exact versions and console.txt. The Java startup label still reads 0.1.0 because the tested binary is retained.
-4. Record 42.22 results separately from the historical 42.21 validation. Address a failed check before claiming compatibility or publishing.
+2. Open the existing Workshop uploader project whose published item ID is **3823974655**. Keep its current workshop metadata and artwork. Do not create a new listing or clear its published ID.
+3. Replace its Contents/mods/ViewpointAudioBalance folder with the 0.1.1 package. Confirm Contents/mods/ViewpointAudioBalance/42/mod.info declares modversion=0.1.1 and versionMax=42.22. Keep the empty common directory.
+4. Preserve the existing item title, required items and listing identity. Required items remain Project Viewpoint (3809306528) and ZombieBuddy (3619862853). No separate Mod Options dependency is needed.
+5. Use WORKSHOP_DESCRIPTION.txt for the updated listing description. It records completed owner testing and preserves the feature details. Avoid claiming support for 42.23 or arbitrary future agent versions.
+6. Use WORKSHOP_CHANGE_NOTE.txt for the update's change note.
+7. Upload to the existing item. Fully restart and check the Workshop-installed copy after the update; avoid simultaneously enabling a local development copy.
 
-## Update after the tests pass
+The Java startup label still reads 0.1.0 because the tested binary is retained; package metadata identifies this update as 0.1.1. Existing saved gain choices use the same keys.
 
-1. Open the **existing** Workshop uploader project whose published item ID is **3823974655**. Keep its current workshop metadata and artwork. Do not create a new listing or clear its published ID.
-2. Update its Contents/mods/ViewpointAudioBalance folder with the candidate files. Confirm Contents/mods/ViewpointAudioBalance/42/mod.info declares modversion=0.1.1 and versionMax=42.22.
-3. Preserve the existing item title, required items and listing identity. Required items remain Project Viewpoint (3809306528) and ZombieBuddy (3619862853). No separate Mod Options dependency is needed.
-4. Once integration results are recorded, replace the candidate-testing notice in WORKSHOP_DESCRIPTION.txt with the actual tested versions/results and use that description on the existing listing. Avoid claiming support for 42.23 or arbitrary future agent versions.
-5. Suggested change note after a pass: "Build 42.22 compatibility update. Updated game-version metadata; retained the existing audio implementation, independent gain controls and saved preferences."
-6. The project owner performs the existing-item upload after testing. Nothing has been published by this candidate preparation.
-
-Do not bundle the game or dependency JARs, console logs or the local research/test environment. Include this mod's compiled client JAR, Lua file, source, license and documentation. Keep the B42 common directory in the packaged folder, even though an empty directory is not stored by Git.
+Do not bundle the game or dependency JARs, console logs or the local research/test environment. Include this mod's compiled client JAR, Lua file, source, license and documentation. Nothing in these instructions performs a Steam upload.
 
 ## Credits
 

@@ -1,6 +1,6 @@
 # Architecture and findings
 
-For the 0.1.1 Build 42.22 metadata-only candidate, see [Compatibility review](COMPATIBILITY_REVIEW.md). Runtime code, Lua controls and the released JAR remain unchanged; new-version in-game testing is pending. The inspection details below originate from the supplied 42.21 files.
+For the 0.1.1 Build 42.22 metadata-only update, see [Compatibility review](COMPATIBILITY_REVIEW.md). Runtime code, Lua controls and the released JAR remain unchanged; the owner reported successful new-version in-game testing on 2026-12-02. The inspection details below originate from the supplied 42.21 files.
 
 ## Evidence
 

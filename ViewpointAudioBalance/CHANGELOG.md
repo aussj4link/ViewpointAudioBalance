@@ -1,13 +1,13 @@
 # Changelog
 
-## 0.1.1 — Build 42.22 test candidate, 2026-12-01
+## 0.1.1 — Build 42.22 compatibility update, 2026-12-02
 
 - Raised the game-version maximum from 42.21 to 42.22, retaining support for the previously validated 42.21 line.
 - Reviewed current stable 42.22.2, Viewpoint alpha 0.1.7 and released ZombieBuddy agent 2.3.4 APIs before making changes.
 - Kept the production Java sources, runtime JAR, Lua options code, gain choices/defaults and saved keys unchanged. No code change was demonstrated necessary.
 - Kept the existing ZombieBuddy version range; installer and unreleased source-branch versions are not treated as new agent releases.
-- Added compatibility evidence and current-version regression instructions. Build 42.22.2 in-game validation is pending.
-- Preserved Workshop item 3823974655 and mod ID ViewpointAudioBalance. No update is published by candidate preparation.
+- Added compatibility evidence and regression procedures. On 2026-12-02 the owner reported completing all in-game testing successfully on the Build 42.22 test package.
+- Preserved Workshop item 3823974655 and mod ID ViewpointAudioBalance. Workshop publication remains a separate owner-managed step.
 
 ## 0.1.0 — first Workshop candidate, 2026-10-21
 

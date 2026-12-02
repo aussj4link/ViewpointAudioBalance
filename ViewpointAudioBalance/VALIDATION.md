@@ -28,6 +28,6 @@ The repository's later release validation in TESTING.md records all 12 manual ch
 
 Package 0.1.1 is a metadata/documentation-only compatibility candidate for stable game 42.22.2 and Viewpoint alpha 0.1.7, with released ZombieBuddy agent 2.3.4. Review and baseline checks occurred before editing. No required runtime code change was established. The game maximum is now 42.22 and the minimum remains 42.21; 42.23 prerelease is not enabled.
 
-The production Java sources, Lua options file and JAR are unchanged from main at af587ccde74546cc24d563dc1c329c87fe602fb1. The existing JVM/Lua logic suites pass under the local harnesses. Actual installed 42.22.2 game/Viewpoint binary checks and in-game regression results are pending. See COMPATIBILITY_REVIEW.md for source evidence, test-environment limitations and the unchanged runtime hash.
+The production Java sources, Lua options file and JAR are unchanged from main at af587ccde74546cc24d563dc1c329c87fe602fb1. The existing JVM/Lua logic suites pass under the local harnesses. The owner subsequently reported successful completion of all in-game testing on 2026-12-02. No new log or exact installed version inventory was supplied with that report; the listed versions remain the test targets. Installed game/Viewpoint binaries were not independently inspected in this workspace. See COMPATIBILITY_REVIEW.md for source evidence, test-environment limitations and the unchanged runtime hash.
 
-Workshop item 3823974655 is preserved. No merge, release or Workshop update is performed by this preparation.
+Workshop item 3823974655 is preserved. The successful owner report completes the planned manual validation for package 0.1.1; the Java JAR and Lua code remain unchanged. Workshop publication is a separate owner-managed step.

@@ -4,9 +4,9 @@ Independent volume controls for world effects and background ambience in Project
 
 If footsteps, doors, combat or the ambient soundscape feel too quiet in Viewpoint, this mod lets you raise them to a comfortable level without turning up music or menu clicks. It adjusts playback gain while retaining the game's sound events, spatial positioning and distance settings.
 
-**Version 0.1.1 — Build 42.22 compatibility test candidate.** The game-version gate now permits 42.21–42.22. The Java JAR, Lua options code and saved preference keys are unchanged. Testing on stable 42.22.2 with Viewpoint alpha 0.1.7 and ZombieBuddy 2.3.4 is pending; see [Compatibility review](COMPATIBILITY_REVIEW.md).
+**Version 0.1.1 — Build 42.22 compatibility update.** The game-version gate now permits 42.21–42.22. The Java JAR, Lua options code and saved preference keys are unchanged. On 2026-12-02 the project owner reported completing the in-game regression testing successfully; see [Testing](TESTING.md) and [Compatibility review](COMPATIBILITY_REVIEW.md).
 
-The published 0.1.0 release passed all 12 reported manual Workshop regression checks on Build 42.21. That historical result does not establish a pass on 42.22.2. This candidate is for local testing before updating the existing listing.
+The original 0.1.0 release passed all 12 reported manual Workshop regression checks on Build 42.21. The 0.1.1 Build 42.22 test package has now passed owner-reported in-game testing. Workshop publication is handled separately by the owner.
 
 [Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3823974655) | [Testing and validation](TESTING.md) | [Detailed validation notes](VALIDATION.md)
 
@@ -47,9 +47,9 @@ Installing, updating or removing the Java mod requires a **full game restart**. 
 
 ## Requirements and compatibility
 
-- Project Zomboid **42.21–42.22**. Stable **42.22.2** is the new test target; **42.23 prerelease is not enabled** by this candidate.
-- **Project Viewpoint**: original validation used the supplied **0.1.6.1 API**. **Alpha 0.1.7** is the new integration target; its published internals retain the mode flag used here.
-- **ZombieBuddy**, originally tested in-game with **2.3.4**, which remains the released agent version reviewed for this candidate. The existing allowed range stays **2.3.0–2.3.4**. Installer **4.4** is not agent version 4.4.
+- Project Zomboid **42.21–42.22**. Stable **42.22.2** was the compatibility test target; **42.23 prerelease is not enabled** by this update.
+- **Project Viewpoint**: original validation used the supplied **0.1.6.1 API**. **Alpha 0.1.7** was the integration target; its published internals retain the mode flag used here.
+- **ZombieBuddy**, originally tested in-game with **2.3.4**, which remains the released agent version reviewed for this update. The existing allowed range stays **2.3.0–2.3.4**. Installer **4.4** is not agent version 4.4.
 
 There is one small hook at an existing clip-volume calculation, with no extra update loop, replacement audio bank or save-data changes. Mods patching that same calculation or redefining categories may interact. Unsupported custom categories and sounds bypassing GameSoundClip may not respond.
 

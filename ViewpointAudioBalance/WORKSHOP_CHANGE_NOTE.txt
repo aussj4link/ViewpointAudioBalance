@@ -1,0 +1,8 @@
+Version 0.1.1 — Build 42.22 compatibility update
+
+- Enabled the Build 42.22 line while retaining Build 42.21 support.
+- Completed maintainer in-game regression testing successfully.
+- Preserved the existing audio implementation, independent effects/ambience controls, live enable/disable, gain choices and saved preferences.
+- No changes to sound distance, positioning, music or menu-volume behavior.
+
+Fully restart Project Zomboid after updating so the Java component loads.
